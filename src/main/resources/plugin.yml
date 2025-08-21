@@ -1,0 +1,5 @@
+name: test_vein_and_smelter
+version: '0.0.1'
+main: net.heptadecagon.testveinandsmelter.TestVeinAndSmelter
+api-version: '1.21'
+authors: [ Heptadecagon ]
